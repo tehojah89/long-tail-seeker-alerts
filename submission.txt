@@ -2,7 +2,7 @@ Project name: TailAlert — Solana long-tail price alerts
 Track: Seeker Mobile Apps (Superteam Long Tail hackathon with CoinGecko data)
 One-line description: Native Android app (Kotlin + Jetpack Compose, official Solana Mobile template) that ranks 80 long-tail Solana-ecosystem coins by 24h move from CoinGecko data, sets on-device price alerts with phone notifications, and connects a Solana wallet via Seeker Connect (Mobile Wallet Adapter, devnet).
 Repo URL: https://github.com/tehojah89/long-tail-seeker-alerts
-APK: GitHub release on the repo (app-debug.apk)
+APK: https://github.com/tehojah89/long-tail-seeker-alerts/releases/tag/v1.0 (TailAlert-debug.apk)
 Demo video: demo.mp4 in the project folder — attach to the X post / submission.
 X caption: x-caption.txt (tags @coingecko_api and @superteam)
 CoinGecko role: core data — bundled real snapshot from /coins/markets (category=solana-ecosystem, filtered $1M-$750M mcap) + keyless live refresh from the public API; no API key ships in the APK; attribution in-app.
