@@ -15,3 +15,8 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+*.log
+demo.mp4
+TailAlert-debug.apk
+.kotlin/

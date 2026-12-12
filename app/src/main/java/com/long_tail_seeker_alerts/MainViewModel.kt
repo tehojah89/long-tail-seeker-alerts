@@ -35,7 +35,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     // wallets can verify your app identity: https://docs.solanamobile.com/android-native/using_mobile_wallet_adapter
     private val seekerConnect = SeekerConnect(
         SeekerConnectConfig(
-            identity = DappIdentity("Long Tail Seeker Alerts", "https://yourdapp.com", "favicon.ico"),
+            identity = DappIdentity("TailAlert", "https://github.com/tehojah89/long-tail-seeker-alerts", "favicon.ico"),
             chain = "solana:devnet",
         ),
         MwaSeekerLink(application),

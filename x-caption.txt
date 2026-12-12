@@ -1,0 +1,9 @@
+📱 TailAlert — my Seeker Mobile entry for the @superteam Long Tail hackathon
+
+A native Android app (Kotlin + Jetpack Compose, official Solana Mobile template) that watches 80 long-tail Solana coins from @coingecko_api, ranks today's movers, and pings your phone when a coin crosses your alert threshold.
+
+Wallet connect + sign via Seeker Connect. No seed phrase, no funds moved, no API key in the APK.
+
+▶️ APK + code: https://github.com/tehojah89/long-tail-seeker-alerts
+
+Data by CoinGecko. #Solana #Seeker #CoinGecko

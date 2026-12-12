@@ -6,6 +6,7 @@ plugins {
 android {
     namespace = "com.long_tail_seeker_alerts"
     compileSdk = 37
+    buildToolsVersion = "37.0.0"
 
     defaultConfig {
         applicationId = "com.long_tail_seeker_alerts"
